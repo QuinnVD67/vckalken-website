@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-18T01:57",
+ "updated": "2026-11-21T20:15",
  "matches": [
   {
    "team": "jongens-u15-a",
@@ -2453,7 +2453,15 @@
    "number": "OMU15N3R1f-0025",
    "loc": "away",
    "cancelled": false,
-   "url": "https://www.volleyscores.be/direct/O-1464"
+   "url": "https://www.volleyscores.be/direct/O-1464",
+   "score": "1 - 3",
+   "sets": [
+    "18/25",
+    "24/26",
+    "14/25",
+    "25/14"
+   ],
+   "result": "win"
   },
   {
    "team": "dames-a",
