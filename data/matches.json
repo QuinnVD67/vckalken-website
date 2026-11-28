@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-24T14:43",
+ "updated": "2026-11-28T18:32",
  "matches": [
   {
    "team": "jongens-u15-a",
@@ -2755,7 +2755,15 @@
    "number": "OMU13N3R1e-0028",
    "loc": "away",
    "cancelled": false,
-   "url": "https://www.volleyscores.be/direct/O-1464"
+   "url": "https://www.volleyscores.be/direct/O-1464",
+   "score": "4 - 0",
+   "sets": [
+    "25/11",
+    "25/16",
+    "25/8",
+    "25/17"
+   ],
+   "result": "loss"
   },
   {
    "team": "heren-c",
@@ -2770,7 +2778,15 @@
    "number": "OHP3A-0038",
    "loc": "away",
    "cancelled": false,
-   "url": "https://www.volleyscores.be/direct/O-1464"
+   "url": "https://www.volleyscores.be/direct/O-1464",
+   "score": "0 - 3",
+   "sets": [
+    "20/25",
+    "13/25",
+    "23/25"
+   ],
+   "reserves": "0 - 3",
+   "result": "win"
   },
   {
    "team": "meisjes-u15-b",
@@ -2785,7 +2801,15 @@
    "number": "OMU15N3R1f-0030",
    "loc": "home",
    "cancelled": false,
-   "url": "https://www.volleyscores.be/direct/O-1464"
+   "url": "https://www.volleyscores.be/direct/O-1464",
+   "score": "3 - 1",
+   "sets": [
+    "25/23",
+    "25/23",
+    "22/25",
+    "25/20"
+   ],
+   "result": "win"
   },
   {
    "team": "meisjes-u17-a",
@@ -2800,7 +2824,15 @@
    "number": "OMU17N1R1b-0019",
    "loc": "away",
    "cancelled": false,
-   "url": "https://www.volleyscores.be/direct/O-1464"
+   "url": "https://www.volleyscores.be/direct/O-1464",
+   "score": "0 - 4",
+   "sets": [
+    "24/26",
+    "23/25",
+    "22/25",
+    "17/25"
+   ],
+   "result": "win"
   },
   {
    "team": "meisjes-u17-b",
