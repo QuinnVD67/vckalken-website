@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T00:40",
+ "updated": "2026-11-29T18:51",
  "matches": [
   {
    "team": "jongens-u15-a",
@@ -2943,7 +2943,15 @@
    "number": "OJU15N1R1-0031",
    "loc": "away",
    "cancelled": false,
-   "url": "https://www.volleyscores.be/direct/O-1464"
+   "url": "https://www.volleyscores.be/direct/O-1464",
+   "score": "0 - 4",
+   "sets": [
+    "15/25",
+    "17/25",
+    "19/25",
+    "9/25"
+   ],
+   "result": "win"
   },
   {
    "team": "heren-b",
