@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T21:29",
+ "updated": "2026-12-06T03:20",
  "matches": [
   {
    "team": "jongens-u15-a",
@@ -3062,7 +3062,17 @@
    "number": "ODP4B-0028",
    "loc": "home",
    "cancelled": false,
-   "url": "https://www.volleyscores.be/direct/O-1464"
+   "url": "https://www.volleyscores.be/direct/O-1464",
+   "score": "3 - 2",
+   "sets": [
+    "23/25",
+    "15/25",
+    "25/21",
+    "25/20",
+    "15/12"
+   ],
+   "reserves": "1 - 2",
+   "result": "win"
   },
   {
    "team": "dames-b",
