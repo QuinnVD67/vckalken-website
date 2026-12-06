@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T03:20",
+ "updated": "2026-12-06T21:31",
  "matches": [
   {
    "team": "jongens-u15-a",
@@ -3087,7 +3087,17 @@
    "number": "ODP3A-0064",
    "loc": "home",
    "cancelled": false,
-   "url": "https://www.volleyscores.be/direct/O-1464"
+   "url": "https://www.volleyscores.be/direct/O-1464",
+   "score": "2 - 3",
+   "sets": [
+    "25/23",
+    "12/25",
+    "20/25",
+    "25/18",
+    "13/15"
+   ],
+   "reserves": "0 - 3",
+   "result": "loss"
   },
   {
    "team": "jongens-u15-a",
