@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T21:31",
+ "updated": "2026-12-13T06:57",
  "matches": [
   {
    "team": "jongens-u15-a",
@@ -3112,7 +3112,16 @@
    "number": "OJU15N1R1-0022",
    "loc": "away",
    "cancelled": false,
-   "url": "https://www.volleyscores.be/direct/O-1464"
+   "url": "https://www.volleyscores.be/direct/O-1464",
+   "score": "3 - 2",
+   "sets": [
+    "19/25",
+    "25/19",
+    "15/25",
+    "25/19",
+    "15/12"
+   ],
+   "result": "loss"
   },
   {
    "team": "heren-a",
@@ -3127,7 +3136,17 @@
    "number": "NAT3H-A-0104",
    "loc": "home",
    "cancelled": false,
-   "url": "https://www.volleyscores.be/direct/O-1464"
+   "url": "https://www.volleyscores.be/direct/O-1464",
+   "score": "2 - 3",
+   "sets": [
+    "28/26",
+    "18/25",
+    "23/25",
+    "25/23",
+    "10/15"
+   ],
+   "reserves": "1 - 2",
+   "result": "loss"
   },
   {
    "team": "dames-c",
@@ -3142,7 +3161,15 @@
    "number": "ODP4B-0003",
    "loc": "away",
    "cancelled": false,
-   "url": "https://www.volleyscores.be/direct/O-1464"
+   "url": "https://www.volleyscores.be/direct/O-1464",
+   "score": "3 - 0",
+   "sets": [
+    "25/10",
+    "25/19",
+    "25/11"
+   ],
+   "reserves": "3 - 0",
+   "result": "loss"
   },
   {
    "team": "dames-a",
@@ -3157,7 +3184,16 @@
    "number": "ODP1-0001",
    "loc": "home",
    "cancelled": false,
-   "url": "https://www.volleyscores.be/direct/O-1464"
+   "url": "https://www.volleyscores.be/direct/O-1464",
+   "score": "3 - 1",
+   "sets": [
+    "17/25",
+    "25/15",
+    "26/24",
+    "25/22"
+   ],
+   "reserves": "1 - 2",
+   "result": "win"
   },
   {
    "team": "heren-c",
