@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T18:43",
+ "updated": "2026-12-19T22:17",
  "matches": [
   {
    "team": "jongens-u15-a",
@@ -3256,7 +3256,15 @@
    "number": "ODP4B-0068",
    "loc": "home",
    "cancelled": false,
-   "url": "https://www.volleyscores.be/direct/O-1464"
+   "url": "https://www.volleyscores.be/direct/O-1464",
+   "score": "3 - 0",
+   "sets": [
+    "25/15",
+    "25/16",
+    "25/21"
+   ],
+   "reserves": "1 - 2",
+   "result": "win"
   },
   {
    "team": "gemengd-u13",
