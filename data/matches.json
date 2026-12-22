@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T11:13",
+ "updated": "2026-12-22T20:19",
  "matches": [
   {
    "team": "jongens-u15-a",
@@ -3987,6 +3987,21 @@
    "url": "https://www.volleyscores.be/direct/O-1464"
   },
   {
+   "team": "gemengd-u13",
+   "cat": "jeugd",
+   "date": "20/02/2027",
+   "time": "15:30",
+   "iso": "2027-02-20T15:30",
+   "home": "Sferos VBK DEINZE",
+   "away": "VC KALKEN",
+   "hall": "Deinze, Sporthal Palaestra, Kastanjelaan 55, 9800 Deinze Belgie",
+   "league": "U13 · Niveau 1",
+   "number": "OJU13N2R2B-0012",
+   "loc": "away",
+   "cancelled": false,
+   "url": "https://www.volleyscores.be/direct/O-1464"
+  },
+  {
    "team": "meisjes-u15-b",
    "cat": "jeugd",
    "date": "20/02/2027",
@@ -4012,21 +4027,6 @@
    "hall": "Nieuwkerken, Sporthal De Mispelaer, Gyselstraat 41, 9100 Nieuwkerken-Waas Belgie",
    "league": "Heren C · Promo 3A",
    "number": "OHP3A-0062",
-   "loc": "away",
-   "cancelled": false,
-   "url": "https://www.volleyscores.be/direct/O-1464"
-  },
-  {
-   "team": "gemengd-u13",
-   "cat": "jeugd",
-   "date": "20/02/2027",
-   "time": "16:15",
-   "iso": "2027-02-20T16:15",
-   "home": "Sferos VBK DEINZE",
-   "away": "VC KALKEN",
-   "hall": "Deinze, Sporthal Palaestra, Kastanjelaan 55, 9800 Deinze Belgie",
-   "league": "U13 · Niveau 1",
-   "number": "OJU13N2R2B-0012",
    "loc": "away",
    "cancelled": false,
    "url": "https://www.volleyscores.be/direct/O-1464"
