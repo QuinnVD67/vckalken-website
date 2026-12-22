@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T16:19",
+ "updated": "2026-12-22T11:13",
  "matches": [
   {
    "team": "jongens-u15-a",
@@ -3342,6 +3342,21 @@
    "url": "https://www.volleyscores.be/direct/O-1464"
   },
   {
+   "team": "meisjes-u13",
+   "cat": "jeugd",
+   "date": "09/01/2027",
+   "time": "15:00",
+   "iso": "2027-01-09T15:00",
+   "home": "VC Felco GAVERE C",
+   "away": "VC KALKEN (+)",
+   "hall": "Gavere, Sporthal Scaldis, Sportdreef 1B, 9890 Gavere Belgie",
+   "league": "Meisjes U13 · Niveau 3",
+   "number": "OMU13N3R2C-0021",
+   "loc": "away",
+   "cancelled": false,
+   "url": "https://www.volleyscores.be/direct/O-1464"
+  },
+  {
    "team": "meisjes-u15-b",
    "cat": "jeugd",
    "date": "09/01/2027",
@@ -3627,6 +3642,21 @@
    "url": "https://www.volleyscores.be/direct/O-1464"
   },
   {
+   "team": "heren-c",
+   "cat": "heren",
+   "date": "30/01/2027",
+   "time": "15:00",
+   "iso": "2027-01-30T15:00",
+   "home": "Vamos STEKENE - SINT-GILLIS-WAAS C",
+   "away": "VC KALKEN C",
+   "hall": "Stekene, Sporthal De Sportstek, Nieuwstraat 60D, 9190 Stekene Belgie",
+   "league": "Heren C · Promo 3A",
+   "number": "OHP3A-0055",
+   "loc": "away",
+   "cancelled": false,
+   "url": "https://www.volleyscores.be/direct/O-1464"
+  },
+  {
    "team": "meisjes-u15-b",
    "cat": "jeugd",
    "date": "30/01/2027",
@@ -3638,21 +3668,6 @@
    "league": "Meisjes U15 · Niveau 3",
    "number": "OMU15N2R2A-0008",
    "loc": "home",
-   "cancelled": false,
-   "url": "https://www.volleyscores.be/direct/O-1464"
-  },
-  {
-   "team": "heren-c",
-   "cat": "heren",
-   "date": "30/01/2027",
-   "time": "16:30",
-   "iso": "2027-01-30T16:30",
-   "home": "Vamos STEKENE - SINT-GILLIS-WAAS C",
-   "away": "VC KALKEN C",
-   "hall": "Stekene, Sporthal De Sportstek, Nieuwstraat 60D, 9190 Stekene Belgie",
-   "league": "Heren C · Promo 3A",
-   "number": "OHP3A-0055",
-   "loc": "away",
    "cancelled": false,
    "url": "https://www.volleyscores.be/direct/O-1464"
   },
@@ -3792,21 +3807,6 @@
    "url": "https://www.volleyscores.be/direct/O-1464"
   },
   {
-   "team": "gemengd-u13",
-   "cat": "jeugd",
-   "date": "13/02/2027",
-   "time": "12:00",
-   "iso": "2027-02-13T12:00",
-   "home": "VT Real Juri WETTEREN A",
-   "away": "VC KALKEN",
-   "hall": "Wetteren, Sporthal De Warande, Warandelaan 14B, 9230 Wetteren Belgie",
-   "league": "U13 · Niveau 1",
-   "number": "OJU13N2R2B-0019",
-   "loc": "away",
-   "cancelled": false,
-   "url": "https://www.volleyscores.be/direct/O-1464"
-  },
-  {
    "team": "meisjes-u15-a",
    "cat": "jeugd",
    "date": "13/02/2027",
@@ -3832,6 +3832,21 @@
    "hall": "Belsele, Sporthal De Klavers, St-Andriesstraat, 9111 Belsele Belgie",
    "league": "Meisjes U17 · Niveau 1",
    "number": "OMU17N1R2B-0020",
+   "loc": "away",
+   "cancelled": false,
+   "url": "https://www.volleyscores.be/direct/O-1464"
+  },
+  {
+   "team": "gemengd-u13",
+   "cat": "jeugd",
+   "date": "13/02/2027",
+   "time": "15:00",
+   "iso": "2027-02-13T15:00",
+   "home": "VT Real Juri WETTEREN A",
+   "away": "VC KALKEN",
+   "hall": "Wetteren, Sporthal De Warande, Warandelaan 14B, 9230 Wetteren Belgie",
+   "league": "U13 · Niveau 1",
+   "number": "OJU13N2R2B-0019",
    "loc": "away",
    "cancelled": false,
    "url": "https://www.volleyscores.be/direct/O-1464"
