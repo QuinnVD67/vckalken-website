@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:24",
+ "updated": "2026-12-23T10:59",
  "matches": [
   {
    "team": "jongens-u15-a",
@@ -3372,21 +3372,6 @@
    "url": "https://www.volleyscores.be/direct/O-1464"
   },
   {
-   "team": "jongens-u15-a",
-   "cat": "jeugd",
-   "date": "09/01/2027",
-   "time": "16:15",
-   "iso": "2027-01-09T16:15",
-   "home": "Volley Team TEMSE",
-   "away": "VC KALKEN (+)",
-   "hall": "Steendorp, Sporthal Het Gelaag, Sparrenlaan 9, 9140 Steendorp Belgie",
-   "league": "Jongens U15 · Niveau 1",
-   "number": "OJU15N2R2A-0002",
-   "loc": "away",
-   "cancelled": false,
-   "url": "https://www.volleyscores.be/direct/O-1464"
-  },
-  {
    "team": "meisjes-u17-a",
    "cat": "jeugd",
    "date": "09/01/2027",
@@ -3412,6 +3397,21 @@
    "hall": "Gavere, Sporthal Scaldis, Sportdreef 1B, 9890 Gavere Belgie",
    "league": "Nationale 3 Heren A",
    "number": "NAT3H-A-0074",
+   "loc": "away",
+   "cancelled": false,
+   "url": "https://www.volleyscores.be/direct/O-1464"
+  },
+  {
+   "team": "jongens-u15-a",
+   "cat": "jeugd",
+   "date": "10/01/2027",
+   "time": "10:30",
+   "iso": "2027-01-10T10:30",
+   "home": "Volley Team TEMSE",
+   "away": "VC KALKEN (+)",
+   "hall": "Steendorp, Sporthal Het Gelaag, Sparrenlaan 9, 9140 Steendorp Belgie",
+   "league": "Jongens U15 · Niveau 1",
+   "number": "OJU15N2R2A-0002",
    "loc": "away",
    "cancelled": false,
    "url": "https://www.volleyscores.be/direct/O-1464"
@@ -3908,6 +3908,21 @@
    "league": "Heren C · Promo 3A",
    "number": "OHP3A-0042",
    "loc": "home",
+   "cancelled": false,
+   "url": "https://www.volleyscores.be/direct/O-1464"
+  },
+  {
+   "team": "jongens-u15-a",
+   "cat": "jeugd",
+   "date": "14/02/2027",
+   "time": "10:00",
+   "iso": "2027-02-14T10:00",
+   "home": "Volley Team TEMSE",
+   "away": "VC KALKEN (+)",
+   "hall": "Steendorp, Sporthal Het Gelaag, Sparrenlaan 9, 9140 Steendorp Belgie",
+   "league": "Jongens U15 · Niveau 1",
+   "number": "OJU15N2R2A-0014",
+   "loc": "away",
    "cancelled": false,
    "url": "https://www.volleyscores.be/direct/O-1464"
   },
@@ -4628,21 +4643,6 @@
    "league": "Meisjes U15 · Niveau 3",
    "number": "OMU15N2R2A-0019",
    "loc": "home",
-   "cancelled": false,
-   "url": "https://www.volleyscores.be/direct/O-1464"
-  },
-  {
-   "team": "jongens-u15-a",
-   "cat": "jeugd",
-   "date": "20/03/2027",
-   "time": "16:15",
-   "iso": "2027-03-20T16:15",
-   "home": "Volley Team TEMSE",
-   "away": "VC KALKEN (+)",
-   "hall": "Steendorp, Sporthal Het Gelaag, Sparrenlaan 9, 9140 Steendorp Belgie",
-   "league": "Jongens U15 · Niveau 1",
-   "number": "OJU15N2R2A-0014",
-   "loc": "away",
    "cancelled": false,
    "url": "https://www.volleyscores.be/direct/O-1464"
   },
