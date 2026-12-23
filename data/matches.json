@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T20:19",
+ "updated": "2026-12-23T02:24",
  "matches": [
   {
    "team": "jongens-u15-a",
@@ -3972,6 +3972,21 @@
    "url": "https://www.volleyscores.be/direct/O-1464"
   },
   {
+   "team": "dames-a",
+   "cat": "dames",
+   "date": "20/02/2027",
+   "time": "14:00",
+   "iso": "2027-02-20T14:00",
+   "home": "VAMOS-NXT",
+   "away": "VC KALKEN A",
+   "hall": "Stekene, Sporthal De Sportstek, Nieuwstraat 60D, 9190 Stekene Belgie",
+   "league": "Dames A · Promo 1",
+   "number": "ODP1-0061",
+   "loc": "away",
+   "cancelled": false,
+   "url": "https://www.volleyscores.be/direct/O-1464"
+  },
+  {
    "team": "meisjes-u13",
    "cat": "jeugd",
    "date": "20/02/2027",
@@ -4027,21 +4042,6 @@
    "hall": "Nieuwkerken, Sporthal De Mispelaer, Gyselstraat 41, 9100 Nieuwkerken-Waas Belgie",
    "league": "Heren C · Promo 3A",
    "number": "OHP3A-0062",
-   "loc": "away",
-   "cancelled": false,
-   "url": "https://www.volleyscores.be/direct/O-1464"
-  },
-  {
-   "team": "dames-a",
-   "cat": "dames",
-   "date": "20/02/2027",
-   "time": "18:00",
-   "iso": "2027-02-20T18:00",
-   "home": "VAMOS-NXT",
-   "away": "VC KALKEN A",
-   "hall": "Stekene, Sporthal De Sportstek, Nieuwstraat 60D, 9190 Stekene Belgie",
-   "league": "Dames A · Promo 1",
-   "number": "ODP1-0061",
    "loc": "away",
    "cancelled": false,
    "url": "https://www.volleyscores.be/direct/O-1464"
