@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T11:22",
+ "updated": "2026-12-24T19:44",
  "matches": [
   {
    "team": "jongens-u15-a",
@@ -4222,6 +4222,21 @@
    "hall": "Laarne, Sporthal Laarne, Leeweg 26, 9270 Laarne Belgie",
    "league": "U13 · Niveau 1",
    "number": "OJU13N2R2B-0013",
+   "loc": "home",
+   "cancelled": false,
+   "url": "https://www.volleyscores.be/direct/O-1464"
+  },
+  {
+   "team": "meisjes-u17-b",
+   "cat": "jeugd",
+   "date": "06/03/2027",
+   "time": "13:30",
+   "iso": "2027-03-06T13:30",
+   "home": "VC KALKEN B (+)",
+   "away": "Forza Evo Volley OUDENAARDE C",
+   "hall": "Laarne, Sporthal Laarne, Leeweg 26, 9270 Laarne Belgie",
+   "league": "Meisjes U17 · Niveau 3",
+   "number": "OMU17N3R2C-0026",
    "loc": "home",
    "cancelled": false,
    "url": "https://www.volleyscores.be/direct/O-1464"
