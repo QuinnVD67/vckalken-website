@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T10:59",
+ "updated": "2026-12-24T11:22",
  "matches": [
   {
    "team": "jongens-u15-a",
@@ -3922,6 +3922,21 @@
    "hall": "Steendorp, Sporthal Het Gelaag, Sparrenlaan 9, 9140 Steendorp Belgie",
    "league": "Jongens U15 · Niveau 1",
    "number": "OJU15N2R2A-0014",
+   "loc": "away",
+   "cancelled": false,
+   "url": "https://www.volleyscores.be/direct/O-1464"
+  },
+  {
+   "team": "meisjes-u17-b",
+   "cat": "jeugd",
+   "date": "14/02/2027",
+   "time": "10:00",
+   "iso": "2027-02-14T10:00",
+   "home": "Forza Evo Volley OUDENAARDE C",
+   "away": "VC KALKEN B (+)",
+   "hall": "Leupegem, 't Sportkot, Sompelplein 39B, 9700 Leupegem Belgie",
+   "league": "Meisjes U17 · Niveau 3",
+   "number": "OMU17N3R2C-0024",
    "loc": "away",
    "cancelled": false,
    "url": "https://www.volleyscores.be/direct/O-1464"
