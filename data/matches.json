@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T19:44",
+ "updated": "2026-12-26T18:40",
  "matches": [
   {
    "team": "jongens-u15-a",
@@ -3612,21 +3612,6 @@
    "url": "https://www.volleyscores.be/direct/O-1464"
   },
   {
-   "team": "meisjes-u13",
-   "cat": "jeugd",
-   "date": "30/01/2027",
-   "time": "14:00",
-   "iso": "2027-01-30T14:00",
-   "home": "Lindemans AALST B (UP) (+)",
-   "away": "VC KALKEN (+)",
-   "hall": "Moorsel, Sporthal Faluintjes, Beugemstraat, 9310 Moorsel Belgie",
-   "league": "Meisjes U13 · Niveau 3",
-   "number": "OMU13N3R2C-0006",
-   "loc": "away",
-   "cancelled": false,
-   "url": "https://www.volleyscores.be/direct/O-1464"
-  },
-  {
    "team": "dames-b",
    "cat": "dames",
    "date": "30/01/2027",
@@ -3653,6 +3638,21 @@
    "league": "Heren C · Promo 3A",
    "number": "OHP3A-0055",
    "loc": "away",
+   "cancelled": false,
+   "url": "https://www.volleyscores.be/direct/O-1464"
+  },
+  {
+   "team": "meisjes-u13",
+   "cat": "jeugd",
+   "date": "30/01/2027",
+   "time": "15:30",
+   "iso": "2027-01-30T15:30",
+   "home": "VC KALKEN (+)",
+   "away": "Lindemans AALST B (UP) (+)",
+   "hall": "Laarne, Sporthal Laarne, Leeweg 26, 9270 Laarne Belgie",
+   "league": "Meisjes U13 · Niveau 3",
+   "number": "OMU13N3R2C-0016",
+   "loc": "home",
    "cancelled": false,
    "url": "https://www.volleyscores.be/direct/O-1464"
   },
@@ -4860,14 +4860,14 @@
    "team": "meisjes-u13",
    "cat": "jeugd",
    "date": "17/04/2027",
-   "time": "15:30",
-   "iso": "2027-04-17T15:30",
-   "home": "VC KALKEN (+)",
-   "away": "Lindemans AALST B (UP) (+)",
-   "hall": "Laarne, Sporthal Laarne, Leeweg 26, 9270 Laarne Belgie",
+   "time": "14:00",
+   "iso": "2027-04-17T14:00",
+   "home": "Lindemans AALST B (UP) (+)",
+   "away": "VC KALKEN (+)",
+   "hall": "Moorsel, Sporthal Faluintjes, Beugemstraat, 9310 Moorsel Belgie",
    "league": "Meisjes U13 · Niveau 3",
-   "number": "OMU13N3R2C-0016",
-   "loc": "home",
+   "number": "OMU13N3R2C-0006",
+   "loc": "away",
    "cancelled": false,
    "url": "https://www.volleyscores.be/direct/O-1464"
   },
