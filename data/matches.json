@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:40",
+ "updated": "2026-12-27T14:16",
  "matches": [
   {
    "team": "jongens-u15-a",
@@ -3417,21 +3417,6 @@
    "url": "https://www.volleyscores.be/direct/O-1464"
   },
   {
-   "team": "jongens-u15-a",
-   "cat": "jeugd",
-   "date": "16/01/2027",
-   "time": "12:30",
-   "iso": "2027-01-16T12:30",
-   "home": "Lindemans AALST (+)",
-   "away": "VC KALKEN (+)",
-   "hall": "Moorsel, Sporthal Faluintjes, Beugemstraat, 9310 Moorsel Belgie",
-   "league": "Jongens U15 · Niveau 1",
-   "number": "OJU15N2R2A-0004",
-   "loc": "away",
-   "cancelled": false,
-   "url": "https://www.volleyscores.be/direct/O-1464"
-  },
-  {
    "team": "meisjes-u15-b",
    "cat": "jeugd",
    "date": "16/01/2027",
@@ -3567,6 +3552,21 @@
    "url": "https://www.volleyscores.be/direct/O-1464"
   },
   {
+   "team": "jongens-u15-a",
+   "cat": "jeugd",
+   "date": "17/01/2027",
+   "time": "15:30",
+   "iso": "2027-01-17T15:30",
+   "home": "VC KALKEN (+)",
+   "away": "Lindemans AALST (+)",
+   "hall": "Laarne, Sporthal Laarne, Leeweg 26, 9270 Laarne Belgie",
+   "league": "Jongens U15 · Niveau 1",
+   "number": "OJU15N2R2A-0010",
+   "loc": "home",
+   "cancelled": false,
+   "url": "https://www.volleyscores.be/direct/O-1464"
+  },
+  {
    "team": "heren-c",
    "cat": "heren",
    "date": "17/01/2027",
@@ -3672,6 +3672,21 @@
    "url": "https://www.volleyscores.be/direct/O-1464"
   },
   {
+   "team": "jongens-u15-a",
+   "cat": "jeugd",
+   "date": "30/01/2027",
+   "time": "19:30",
+   "iso": "2027-01-30T19:30",
+   "home": "VC KALKEN (+)",
+   "away": "Sferos VBK DEINZE (+)",
+   "hall": "Laarne, Sporthal Laarne, Leeweg 26, 9270 Laarne Belgie",
+   "league": "Jongens U15 · Niveau 1",
+   "number": "OJU15N2R2A-0006",
+   "loc": "home",
+   "cancelled": false,
+   "url": "https://www.volleyscores.be/direct/O-1464"
+  },
+  {
    "team": "heren-a",
    "cat": "heren",
    "date": "30/01/2027",
@@ -3727,21 +3742,6 @@
    "hall": "Laarne, Sporthal Laarne, Leeweg 26, 9270 Laarne Belgie",
    "league": "Meisjes U17 · Niveau 1",
    "number": "OMU17N1R2B-0006",
-   "loc": "home",
-   "cancelled": false,
-   "url": "https://www.volleyscores.be/direct/O-1464"
-  },
-  {
-   "team": "jongens-u15-a",
-   "cat": "jeugd",
-   "date": "31/01/2027",
-   "time": "15:30",
-   "iso": "2027-01-31T15:30",
-   "home": "VC KALKEN (+)",
-   "away": "Sferos VBK DEINZE (+)",
-   "hall": "Laarne, Sporthal Laarne, Leeweg 26, 9270 Laarne Belgie",
-   "league": "Jongens U15 · Niveau 1",
-   "number": "OJU15N2R2A-0006",
    "loc": "home",
    "cancelled": false,
    "url": "https://www.volleyscores.be/direct/O-1464"
@@ -4227,17 +4227,17 @@
    "url": "https://www.volleyscores.be/direct/O-1464"
   },
   {
-   "team": "meisjes-u17-b",
+   "team": "jongens-u15-a",
    "cat": "jeugd",
    "date": "06/03/2027",
-   "time": "13:30",
-   "iso": "2027-03-06T13:30",
-   "home": "VC KALKEN B (+)",
-   "away": "Forza Evo Volley OUDENAARDE C",
-   "hall": "Laarne, Sporthal Laarne, Leeweg 26, 9270 Laarne Belgie",
-   "league": "Meisjes U17 · Niveau 3",
-   "number": "OMU17N3R2C-0026",
-   "loc": "home",
+   "time": "14:00",
+   "iso": "2027-03-06T14:00",
+   "home": "Lindemans AALST (+)",
+   "away": "VC KALKEN (+)",
+   "hall": "Moorsel, Sporthal Faluintjes, Beugemstraat, 9310 Moorsel Belgie",
+   "league": "Jongens U15 · Niveau 1",
+   "number": "OJU15N2R2A-0004",
+   "loc": "away",
    "cancelled": false,
    "url": "https://www.volleyscores.be/direct/O-1464"
   },
@@ -4297,6 +4297,21 @@
    "hall": "Laarne, Sporthal Laarne, Leeweg 26, 9270 Laarne Belgie",
    "league": "Heren B · Promo 2",
    "number": "OHP2-0068",
+   "loc": "home",
+   "cancelled": false,
+   "url": "https://www.volleyscores.be/direct/O-1464"
+  },
+  {
+   "team": "meisjes-u17-b",
+   "cat": "jeugd",
+   "date": "06/03/2027",
+   "time": "19:00",
+   "iso": "2027-03-06T19:00",
+   "home": "VC KALKEN B (+)",
+   "away": "Forza Evo Volley OUDENAARDE C",
+   "hall": "Laarne, Sporthal Laarne, Leeweg 26, 9270 Laarne Belgie",
+   "league": "Meisjes U17 · Niveau 3",
+   "number": "OMU17N3R2C-0026",
    "loc": "home",
    "cancelled": false,
    "url": "https://www.volleyscores.be/direct/O-1464"
@@ -4388,21 +4403,6 @@
    "league": "Meisjes U15 · Niveau 3",
    "number": "OMU15N2R2A-0015",
    "loc": "away",
-   "cancelled": false,
-   "url": "https://www.volleyscores.be/direct/O-1464"
-  },
-  {
-   "team": "jongens-u15-a",
-   "cat": "jeugd",
-   "date": "07/03/2027",
-   "time": "15:30",
-   "iso": "2027-03-07T15:30",
-   "home": "VC KALKEN (+)",
-   "away": "Lindemans AALST (+)",
-   "hall": "Laarne, Sporthal Laarne, Leeweg 26, 9270 Laarne Belgie",
-   "league": "Jongens U15 · Niveau 1",
-   "number": "OJU15N2R2A-0010",
-   "loc": "home",
    "cancelled": false,
    "url": "https://www.volleyscores.be/direct/O-1464"
   },
