@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T20:46",
+ "updated": "2026-12-28T23:28",
  "matches": [
   {
    "team": "jongens-u15-a",
@@ -4827,16 +4827,16 @@
    "url": "https://www.volleyscores.be/direct/O-1464"
   },
   {
-   "team": "jongens-u15-a",
+   "team": "meisjes-u13",
    "cat": "jeugd",
    "date": "17/04/2027",
-   "time": "12:30",
-   "iso": "2027-04-17T12:30",
-   "home": "Lindemans AALST (+)",
+   "time": "10:30",
+   "iso": "2027-04-17T10:30",
+   "home": "Lindemans AALST B (UP) (+)",
    "away": "VC KALKEN (+)",
    "hall": "Moorsel, Sporthal Faluintjes, Beugemstraat, 9310 Moorsel Belgie",
-   "league": "Jongens U15 · Niveau 1",
-   "number": "OJU15N2R2A-0016",
+   "league": "Meisjes U13 · Niveau 3",
+   "number": "OMU13N3R2C-0006",
    "loc": "away",
    "cancelled": false,
    "url": "https://www.volleyscores.be/direct/O-1464"
@@ -4857,16 +4857,16 @@
    "url": "https://www.volleyscores.be/direct/O-1464"
   },
   {
-   "team": "meisjes-u13",
+   "team": "jongens-u15-a",
    "cat": "jeugd",
    "date": "17/04/2027",
    "time": "14:00",
    "iso": "2027-04-17T14:00",
-   "home": "Lindemans AALST B (UP) (+)",
+   "home": "Lindemans AALST (+)",
    "away": "VC KALKEN (+)",
    "hall": "Moorsel, Sporthal Faluintjes, Beugemstraat, 9310 Moorsel Belgie",
-   "league": "Meisjes U13 · Niveau 3",
-   "number": "OMU13N3R2C-0006",
+   "league": "Jongens U15 · Niveau 1",
+   "number": "OJU15N2R2A-0016",
    "loc": "away",
    "cancelled": false,
    "url": "https://www.volleyscores.be/direct/O-1464"
