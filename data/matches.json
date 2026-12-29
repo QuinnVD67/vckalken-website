@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T23:28",
+ "updated": "2026-12-29T18:16",
  "matches": [
   {
    "team": "jongens-u15-a",
@@ -4212,21 +4212,6 @@
    "url": "https://www.volleyscores.be/direct/O-1464"
   },
   {
-   "team": "gemengd-u13",
-   "cat": "jeugd",
-   "date": "06/03/2027",
-   "time": "13:30",
-   "iso": "2027-03-06T13:30",
-   "home": "VC KALKEN",
-   "away": "Vlavo Saturnus MICHELBEKE (+)",
-   "hall": "Laarne, Sporthal Laarne, Leeweg 26, 9270 Laarne Belgie",
-   "league": "U13 · Niveau 1",
-   "number": "OJU13N2R2B-0013",
-   "loc": "home",
-   "cancelled": false,
-   "url": "https://www.volleyscores.be/direct/O-1464"
-  },
-  {
    "team": "jongens-u15-a",
    "cat": "jeugd",
    "date": "06/03/2027",
@@ -4238,21 +4223,6 @@
    "league": "Jongens U15 · Niveau 1",
    "number": "OJU15N2R2A-0004",
    "loc": "away",
-   "cancelled": false,
-   "url": "https://www.volleyscores.be/direct/O-1464"
-  },
-  {
-   "team": "meisjes-u13",
-   "cat": "jeugd",
-   "date": "06/03/2027",
-   "time": "15:30",
-   "iso": "2027-03-06T15:30",
-   "home": "VC KALKEN (+)",
-   "away": "VC KRUISHOUTEM",
-   "hall": "Laarne, Sporthal Laarne, Leeweg 26, 9270 Laarne Belgie",
-   "league": "Meisjes U13 · Niveau 3",
-   "number": "OMU13N3R2C-0009",
-   "loc": "home",
    "cancelled": false,
    "url": "https://www.volleyscores.be/direct/O-1464"
   },
@@ -4403,6 +4373,36 @@
    "league": "Meisjes U15 · Niveau 3",
    "number": "OMU15N2R2A-0015",
    "loc": "away",
+   "cancelled": false,
+   "url": "https://www.volleyscores.be/direct/O-1464"
+  },
+  {
+   "team": "gemengd-u13",
+   "cat": "jeugd",
+   "date": "07/03/2027",
+   "time": "15:30",
+   "iso": "2027-03-07T15:30",
+   "home": "VC KALKEN",
+   "away": "Vlavo Saturnus MICHELBEKE (+)",
+   "hall": "Laarne, Sporthal Laarne, Leeweg 26, 9270 Laarne Belgie",
+   "league": "U13 · Niveau 1",
+   "number": "OJU13N2R2B-0013",
+   "loc": "home",
+   "cancelled": false,
+   "url": "https://www.volleyscores.be/direct/O-1464"
+  },
+  {
+   "team": "meisjes-u13",
+   "cat": "jeugd",
+   "date": "07/03/2027",
+   "time": "15:30",
+   "iso": "2027-03-07T15:30",
+   "home": "VC KALKEN (+)",
+   "away": "VC KRUISHOUTEM",
+   "hall": "Laarne, Sporthal Laarne, Leeweg 26, 9270 Laarne Belgie",
+   "league": "Meisjes U13 · Niveau 3",
+   "number": "OMU13N3R2C-0009",
+   "loc": "home",
    "cancelled": false,
    "url": "https://www.volleyscores.be/direct/O-1464"
   },
