@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T18:16",
+ "updated": "2026-12-30T17:59",
  "matches": [
   {
    "team": "jongens-u15-a",
@@ -4467,21 +4467,6 @@
    "url": "https://www.volleyscores.be/direct/O-1464"
   },
   {
-   "team": "meisjes-u15-b",
-   "cat": "jeugd",
-   "date": "13/03/2027",
-   "time": "14:00",
-   "iso": "2027-03-13T14:00",
-   "home": "VC LOCHRIST-WACHTEBEKE A",
-   "away": "VC KALKEN B",
-   "hall": "Zaffelare, Sporthal 't Veerleveld, K.P.Triestlaan 1, 9080 Zaffelare Belgie",
-   "league": "Meisjes U15 · Niveau 3",
-   "number": "OMU15N2R2A-0017",
-   "loc": "away",
-   "cancelled": false,
-   "url": "https://www.volleyscores.be/direct/O-1464"
-  },
-  {
    "team": "meisjes-u13",
    "cat": "jeugd",
    "date": "13/03/2027",
@@ -4583,6 +4568,21 @@
    "league": "Meisjes U17 · Niveau 1",
    "number": "OMU17N1R2B-0012",
    "loc": "home",
+   "cancelled": false,
+   "url": "https://www.volleyscores.be/direct/O-1464"
+  },
+  {
+   "team": "meisjes-u15-b",
+   "cat": "jeugd",
+   "date": "14/03/2027",
+   "time": "15:00",
+   "iso": "2027-03-14T15:00",
+   "home": "VC LOCHRIST-WACHTEBEKE A",
+   "away": "VC KALKEN B",
+   "hall": "Zeveneken, Sporthal Uyttenhove, Zavel 7, 9080 Zeveneken Belgie",
+   "league": "Meisjes U15 · Niveau 3",
+   "number": "OMU15N2R2A-0017",
+   "loc": "away",
    "cancelled": false,
    "url": "https://www.volleyscores.be/direct/O-1464"
   },
@@ -4797,6 +4797,21 @@
    "url": "https://www.volleyscores.be/direct/O-1464"
   },
   {
+   "team": "meisjes-u15-b",
+   "cat": "jeugd",
+   "date": "03/04/2027",
+   "time": "14:00",
+   "iso": "2027-04-03T14:00",
+   "home": "VC Belvoc BELSELE A",
+   "away": "VC KALKEN B",
+   "hall": "Belsele, Sporthal De Klavers, St-Andriesstraat, 9111 Belsele Belgie",
+   "league": "Meisjes U15 · Niveau 3",
+   "number": "OMU15N2R2A-0023",
+   "loc": "away",
+   "cancelled": false,
+   "url": "https://www.volleyscores.be/direct/O-1464"
+  },
+  {
    "team": "dames-c",
    "cat": "dames",
    "date": "04/04/2027",
@@ -4867,21 +4882,6 @@
    "hall": "Moorsel, Sporthal Faluintjes, Beugemstraat, 9310 Moorsel Belgie",
    "league": "Jongens U15 · Niveau 1",
    "number": "OJU15N2R2A-0016",
-   "loc": "away",
-   "cancelled": false,
-   "url": "https://www.volleyscores.be/direct/O-1464"
-  },
-  {
-   "team": "meisjes-u17-a",
-   "cat": "jeugd",
-   "date": "17/04/2027",
-   "time": "15:30",
-   "iso": "2027-04-17T15:30",
-   "home": "Vamos STEKENE - SINT-GILLIS-WAAS A",
-   "away": "VC KALKEN A",
-   "hall": "Stekene, Sporthal De Sportstek, Nieuwstraat 60D, 9190 Stekene Belgie",
-   "league": "Meisjes U17 · Niveau 1",
-   "number": "OMU17N1R2B-0016",
    "loc": "away",
    "cancelled": false,
    "url": "https://www.volleyscores.be/direct/O-1464"
@@ -5007,16 +5007,16 @@
    "url": "https://www.volleyscores.be/direct/O-1464"
   },
   {
-   "team": "meisjes-u15-b",
+   "team": "meisjes-u17-a",
    "cat": "jeugd",
    "date": "18/04/2027",
-   "time": "13:30",
-   "iso": "2027-04-18T13:30",
-   "home": "VC Belvoc BELSELE A",
-   "away": "VC KALKEN B",
-   "hall": "Belsele, Sporthal De Klavers, St-Andriesstraat, 9111 Belsele Belgie",
-   "league": "Meisjes U15 · Niveau 3",
-   "number": "OMU15N2R2A-0023",
+   "time": "15:30",
+   "iso": "2027-04-18T15:30",
+   "home": "Vamos STEKENE - SINT-GILLIS-WAAS A",
+   "away": "VC KALKEN A",
+   "hall": "Stekene, Sporthal De Sportstek, Nieuwstraat 60D, 9190 Stekene Belgie",
+   "league": "Meisjes U17 · Niveau 1",
+   "number": "OMU17N1R2B-0016",
    "loc": "away",
    "cancelled": false,
    "url": "https://www.volleyscores.be/direct/O-1464"
